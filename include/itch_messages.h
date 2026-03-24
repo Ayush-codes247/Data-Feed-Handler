@@ -7,7 +7,7 @@ struct AddOrderMessage{
     char     message_type;           // 1 byte  — 'A'
     uint16_t stock_locator;          // 2 bytes
     uint16_t tracking_number;        // 2 bytes
-    uint8_t  timestamp[6];           // 6 bytes — big endian
+    uint64_t  timestamp_ns;           // 6 bytes — big endian
     uint64_t order_reference_number; // 8 bytes
     char     buy_sell_indicator;     // 1 byte  — 'B' or 'S'
     uint32_t shares;                 // 4 bytes
